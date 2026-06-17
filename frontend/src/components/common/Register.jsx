@@ -66,7 +66,7 @@ export default function Register({ setView }) {
             }`}
           >
             <BookOpen className="h-3.5 w-3.5" />
-            Teacher / Supervisor
+            Teacher 
           </button>
           <button
             type="button"
