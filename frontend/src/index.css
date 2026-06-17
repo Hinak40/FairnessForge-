@@ -1,0 +1,20 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+/* Pre-configuring your custom theme colors from your reference design */
+@theme {
+  --color-academicDark: #1E2E3D;
+  --color-academicLightDark: #2C3E50;
+  --color-techTeal: #00B4D8;
+  --color-techTealHover: #0077B6;
+  --color-softGray: #F8F9FA;
+  --font-sans: 'Inter', sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #1E2E3D;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+}
